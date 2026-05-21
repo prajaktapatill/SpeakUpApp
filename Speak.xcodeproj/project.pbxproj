@@ -1,0 +1,411 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BA00000000000000000001 /* SpeakApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000001 /* SpeakApp.swift */; };
+		BA00000000000000000002 /* PlanTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000002 /* PlanTypes.swift */; };
+		BA00000000000000000003 /* PlanData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000003 /* PlanData.swift */; };
+		BA00000000000000000004 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000004 /* Theme.swift */; };
+		BA00000000000000000005 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000005 /* Components.swift */; };
+		BA00000000000000000006 /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000006 /* ProgressStore.swift */; };
+		BA00000000000000000007 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000007 /* BackupService.swift */; };
+		BA00000000000000000008 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000008 /* OnboardingView.swift */; };
+		BA00000000000000000009 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000009 /* TodayView.swift */; };
+		BA0000000000000000000A /* WeeksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000A /* WeeksView.swift */; };
+		BA0000000000000000000B /* DayDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000B /* DayDetailView.swift */; };
+		BA0000000000000000000C /* WarmupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000C /* WarmupView.swift */; };
+		BA0000000000000000000D /* RulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000D /* RulesView.swift */; };
+		BA0000000000000000000E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000E /* SettingsView.swift */; };
+		BA0000000000000000000F /* Assets.xcassets in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000F /* Assets.xcassets */; };
+		BA00000000000000000010 /* Preview Assets.xcassets in Sources */ = {isa = PBXBuildFile; fileRef = FA00000000000000000010 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FA00000000000000000001 /* SpeakApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpeakApp.swift"; sourceTree = "<group>"; };
+		FA00000000000000000002 /* PlanTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanTypes.swift"; sourceTree = "<group>"; };
+		FA00000000000000000003 /* PlanData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanData.swift"; sourceTree = "<group>"; };
+		FA00000000000000000004 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		FA00000000000000000005 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components.swift"; sourceTree = "<group>"; };
+		FA00000000000000000006 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressStore.swift"; sourceTree = "<group>"; };
+		FA00000000000000000007 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BackupService.swift"; sourceTree = "<group>"; };
+		FA00000000000000000008 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OnboardingView.swift"; sourceTree = "<group>"; };
+		FA00000000000000000009 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TodayView.swift"; sourceTree = "<group>"; };
+		FA0000000000000000000A /* WeeksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeeksView.swift"; sourceTree = "<group>"; };
+		FA0000000000000000000B /* DayDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DayDetailView.swift"; sourceTree = "<group>"; };
+		FA0000000000000000000C /* WarmupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WarmupView.swift"; sourceTree = "<group>"; };
+		FA0000000000000000000D /* RulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RulesView.swift"; sourceTree = "<group>"; };
+		FA0000000000000000000E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		FA0000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		FA00000000000000000010 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AB000000000000000000A005 /* Speak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Speak.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AB000000000000000000A009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AB000000000000000000A002 = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000A004 /* Speak */,
+				AB000000000000000000A003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AB000000000000000000A003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000A005 /* Speak.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB000000000000000000A004 /* Speak */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000001 /* SpeakApp.swift */,
+				CA00000000000000000001 /* Models */,
+				CA00000000000000000002 /* Theme */,
+				CA00000000000000000003 /* Components */,
+				CA00000000000000000004 /* Persistence */,
+				CA00000000000000000005 /* Views */,
+				CA0000000000000000000B /* Resources */,
+				CA0000000000000000000C /* Preview Content */,
+			);
+			path = Speak;
+			sourceTree = "<group>";
+		};
+		CA00000000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000002 /* PlanTypes.swift */,
+				FA00000000000000000003 /* PlanData.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000002 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000004 /* Theme.swift */,
+			);
+			path = "Theme";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000003 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000005 /* Components.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000004 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000006 /* ProgressStore.swift */,
+				FA00000000000000000007 /* BackupService.swift */,
+			);
+			path = "Persistence";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CA00000000000000000006 /* Onboarding */,
+				CA00000000000000000007 /* Today */,
+				CA00000000000000000008 /* Weeks */,
+				CA00000000000000000009 /* Library */,
+				CA0000000000000000000A /* Settings */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000006 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000008 /* OnboardingView.swift */,
+			);
+			path = "Onboarding";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000007 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000009 /* TodayView.swift */,
+			);
+			path = "Today";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000008 /* Weeks */ = {
+			isa = PBXGroup;
+			children = (
+				FA0000000000000000000A /* WeeksView.swift */,
+				FA0000000000000000000B /* DayDetailView.swift */,
+			);
+			path = "Weeks";
+			sourceTree = "<group>";
+		};
+		CA00000000000000000009 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				FA0000000000000000000C /* WarmupView.swift */,
+				FA0000000000000000000D /* RulesView.swift */,
+			);
+			path = "Library";
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000A /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				FA0000000000000000000E /* SettingsView.swift */,
+			);
+			path = "Settings";
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FA0000000000000000000F /* Assets.xcassets */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000C /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FA00000000000000000010 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB000000000000000000A006 /* Speak */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB00000000000000000A000B /* Build configuration list for PBXNativeTarget "Speak" */;
+			buildPhases = (
+				AB000000000000000000A007 /* Sources */,
+				AB000000000000000000A009 /* Frameworks */,
+				AB000000000000000000A008 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Speak;
+			productName = Speak;
+			productReference = AB000000000000000000A005 /* Speak.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AB000000000000000000A001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AB000000000000000000A006 = { CreatedOnToolsVersion = 15.0; };
+				};
+			};
+			buildConfigurationList = AB00000000000000000A000A /* Build configuration list for PBXProject */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = ( en, Base, );
+			mainGroup = AB000000000000000000A002;
+			productRefGroup = AB000000000000000000A003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB000000000000000000A006 /* Speak */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AB000000000000000000A008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA0000000000000000000F /* Assets.xcassets in Resources */,
+				BA00000000000000000010 /* Preview Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AB000000000000000000A007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA00000000000000000001 /* SpeakApp.swift in Sources */,
+				BA00000000000000000002 /* PlanTypes.swift in Sources */,
+				BA00000000000000000003 /* PlanData.swift in Sources */,
+				BA00000000000000000004 /* Theme.swift in Sources */,
+				BA00000000000000000005 /* Components.swift in Sources */,
+				BA00000000000000000006 /* ProgressStore.swift in Sources */,
+				BA00000000000000000007 /* BackupService.swift in Sources */,
+				BA00000000000000000008 /* OnboardingView.swift in Sources */,
+				BA00000000000000000009 /* TodayView.swift in Sources */,
+				BA0000000000000000000A /* WeeksView.swift in Sources */,
+				BA0000000000000000000B /* DayDetailView.swift in Sources */,
+				BA0000000000000000000C /* WarmupView.swift in Sources */,
+				BA0000000000000000000D /* RulesView.swift in Sources */,
+				BA0000000000000000000E /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AB00000000000000000A000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1","$(inherited)");
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AB00000000000000000A000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AB00000000000000000A000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BYYVP5ZL2Q;
+				DEVELOPMENT_ASSET_PATHS = "\"Speak/Preview Content/Preview Assets.xcassets\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SpeakUp'P!";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prajakta.speak;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB00000000000000000A000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BYYVP5ZL2Q;
+				DEVELOPMENT_ASSET_PATHS = "\"Speak/Preview Content/Preview Assets.xcassets\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SpeakUp'P!";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prajakta.speak;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AB00000000000000000A000A /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB00000000000000000A000C /* Debug */,
+				AB00000000000000000A000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB00000000000000000A000B /* Build configuration list for PBXNativeTarget "Speak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB00000000000000000A000E /* Debug */,
+				AB00000000000000000A000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AB000000000000000000A001 /* Project object */;
+}
